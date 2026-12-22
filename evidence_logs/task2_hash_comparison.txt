@@ -1,0 +1,2 @@
+58b239b5fbdd1893dff12fa7db3a0540013012ad  /home/joseph/lab5_carving/originals/J_ub_law.jpg
+58b239b5fbdd1893dff12fa7db3a0540013012ad  /home/joseph/lab5_carving/work/J_ub_law_reconstructed.jpg

@@ -1,0 +1,9 @@
+Disk /home/joseph/lab5_carving/work/usb_extract/usb_fat_carving.001: 119 MiB, 124780544 bytes, 243712 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: dos
+Disk identifier: 0xa1159a00
+
+Device                                                           Boot Start    End Sectors   Size Id Type
+/home/joseph/lab5_carving/work/usb_extract/usb_fat_carving.001p1 *      128 243711  243584 118.9M  e W95 FAT16 (LBA)

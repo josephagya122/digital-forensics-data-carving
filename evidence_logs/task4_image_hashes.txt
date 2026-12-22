@@ -1,0 +1,6 @@
+%%%% HASHDEEP-1.0
+%%%% size,md5,sha1,filename
+## Invoked from: /home/joseph/lab5_carving/work/usb_extract
+## $ hashdeep -c md5,sha1 /home/joseph/lab5_carving/work/usb_extract/usb_fat_carving.001
+## 
+124780544,ba4a1d0ba49f4a6667b00a3b3e85e604,bcc2d49fd49c9521ecb1739f6542c6bf327375ef,/home/joseph/lab5_carving/work/usb_extract/usb_fat_carving.001
